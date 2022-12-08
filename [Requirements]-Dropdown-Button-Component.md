@@ -65,4 +65,4 @@ Appetites will be better defined once we have an established component building 
 
 ## Questions
 
-- Can the dropdown button have a “form” style applied and be used within the input component?
+- Can the dropdown button have a “form” style applied and be used within a form component?
