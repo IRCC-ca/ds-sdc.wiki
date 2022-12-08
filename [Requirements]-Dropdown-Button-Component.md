@@ -62,6 +62,7 @@ Appetites will be better defined once we have an established component building 
 - This excludes the flyout menu that would appear below the dropdown button
 - This potentially excludes the Select form element
 - We do not need a critical type for the dropdown button
+- This excludes any text input or auto-complete functionality
 
 ## Questions
 
