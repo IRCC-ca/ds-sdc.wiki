@@ -45,7 +45,7 @@ Appetites will be better defined once we have an established component building 
 
 ## Rabbit holes
 
-- ...
+- Limit to standard banner component and to existing use cases from the labs
 
 ## No-gos
 
