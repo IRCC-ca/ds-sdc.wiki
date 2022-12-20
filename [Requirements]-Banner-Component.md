@@ -42,6 +42,7 @@ Appetites will be better defined once we have an established component building 
 - True
 - False (default)
 
+## Foreseeable modifications
 
 ## Rabbit holes
 
@@ -49,8 +50,8 @@ Appetites will be better defined once we have an established component building 
 
 ## No-gos
 
-- ...
+- Expand/collapse functionality to reveal long form content
 
 ## Questions
 
-- ...
+- Can an "edge-to-edge" version be made within the same component to handle global/persistent banner messages?
