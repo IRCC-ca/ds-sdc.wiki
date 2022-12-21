@@ -21,7 +21,7 @@ Appetite is essentially how much effort we are willing to put into this componen
 ### Content structure:
 
 * Title
-* Description
+* Description (description can include links, bullets, ordered lists)
 * CTA group:
 * Button, link, External link
 
