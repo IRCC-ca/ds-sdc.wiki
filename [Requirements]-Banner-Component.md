@@ -6,6 +6,12 @@ A banner is a component that provides valuable supporting content to the user co
 
 As a user, it is imperative that I am provided important, useful and insightful messages that help me complete a task or better understand content I am viewing.
 
+##Current use cases
+- Error validation for after the user submits a form. This could display a single error or display multiple errors that occurred.
+- Clicking "Help" button associated to a question in a form displays a dismissable info banner in-line with the form question.
+- Context-specific alerts: warnings or information or critical information
+- Success validation
+
 ## Appetite
 
 Appetites will be better defined once we have an established component building process
@@ -44,14 +50,17 @@ Appetites will be better defined once we have an established component building 
 
 ## Foreseeable modifications
 
+-...
+
 ## Rabbit holes
 
 - Limit to standard banner component and to existing use cases from the labs
 
 ## No-gos
 
-- Expand/collapse functionality to reveal long form content
+- ...
 
 ## Questions
 
 - Can an "edge-to-edge" version be made within the same component to handle global/persistent banner messages?
+- Should we include a function for expand/collapse for longer banner messages?
