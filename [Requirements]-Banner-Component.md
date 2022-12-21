@@ -50,7 +50,7 @@ Appetite is essentially how much effort we are willing to put into this componen
 
 ## Foreseeable modifications
 
--...
+- Ability to add a "more info" icon to any piece of content within the banner. More info icons open a modal displaying related content
 
 ## Rabbit holes
 
