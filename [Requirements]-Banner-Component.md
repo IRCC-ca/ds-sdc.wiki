@@ -58,7 +58,7 @@ Appetites will be better defined once we have an established component building 
 
 ## No-gos
 
-- ...
+- Accommodating any use-cases that should be handled by using a toast/snackbar component
 
 ## Questions
 
