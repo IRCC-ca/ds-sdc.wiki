@@ -64,3 +64,4 @@ Appetite is essentially how much effort we are willing to put into this componen
 
 - Can an "edge-to-edge" version be made within the same component to handle global/persistent banner messages?
 - Should we include a function for expand/collapse for longer banner messages?
+- Will we require different layout options like fluid (banner width grows based on length of content it contains) and fixed (banner remains at a set fixed width)
