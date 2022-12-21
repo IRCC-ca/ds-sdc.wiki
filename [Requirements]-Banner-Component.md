@@ -14,7 +14,7 @@ As a user, it is imperative that I am provided important, useful and insightful 
 
 ## Appetite
 
-Appetites will be better defined once we have an established component building process
+Appetite is essentially how much effort we are willing to put into this component. Appetites will be better defined once we have an established component building process
 
 ## Solution
 
